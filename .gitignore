@@ -1,0 +1,8 @@
+kit.tar.gz
+still-*.png
+.build-tmp/
+gen/
+make_video.py
+pad.wav
+render.log
+__pycache__/
